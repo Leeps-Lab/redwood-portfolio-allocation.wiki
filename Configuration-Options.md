@@ -1,5 +1,3 @@
-#Configuration Options
-
 ### Treatment Options
 
 - **rounds**: `Number`
